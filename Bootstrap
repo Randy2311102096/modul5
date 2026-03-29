@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Praktikum Bootstrap Berwarna</title>
+    
+    <!-- Link CDN Bootstrap 5.3.0 -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+
+    <style>
+        body { background-color: #f0f2f5; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        /* Custom Colorful Header */
+        .hero-header {
+            background: linear-gradient(135deg, #6610f2 0%, #007bff 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+            border-bottom: 5px solid #ffc107;
+        }
+
+        /* Gradient Button Styles */
+        .btn-grad {
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white !important;            
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            border: none;
+            font-weight: 600;
+            margin: 5px;
+        }
+        .btn-grad:hover { background-position: right center; transform: translateY(-3px); }
+
+        .btn-p { background-image: linear-gradient(to right, #1FA2FF 0%, #12D8FA 51%, #1FA2FF 100%); }
+        .btn-s { background-image: linear-gradient(to right, #00b09b 0%, #96c93d 51%, #00b09b 100%); }
+        .btn-d { background-image: linear-gradient(to right, #eb3349 0%, #f45c43 51%, #eb3349 100%); }
+        .btn-w { background-image: linear-gradient(to right, #f09819 0%, #edde5d 51%, #f09819 100%); }
+        .btn-i { background-image: linear-gradient(to right, #4facfe 0%, #00f2fe 51%, #4facfe 100%); }
+
+        /* Grid Visualization */
+        .grid-box { color: white; padding: 20px; border-radius: 8px; font-weight: bold; margin-bottom: 10px; }
+        .bg-purple { background-color: #6f42c1; }
+        .bg-orange { background-color: #fd7e14; }
+    </style>
+</head>
+<body>
+
+    <header class="hero-header text-center shadow">
+        <div class="container">
+            <h1 class="display-4 fw-bold">MODUL 5: BOOTSTRAP</h1>
+            <p class="lead">Implementasi Desain Web Responsif & Berwarna</p>
+        </div>
+    </header>
+
+    <div class="container mb-5">
+        
+        <!-- SECTION 1: GRID SYSTEM -->
+        <section class="mb-5">
+            <h3 class="border-start border-4 border-primary ps-3 mb-4">1. Visualisasi Grid System</h3>
+            <div class="row text-center">
+                <div class="col-12 col-md-8">
+                    <div class="grid-box bg-purple shadow-sm">Kolom Utama (.col-md-8)</div>
+                </div>
+                <div class="col-6 col-md-4">
+                    <div class="grid-box bg-orange shadow-sm">Sidebar (.col-md-4)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: TABLE HOVER -->
+        <section class="mb-5">
+            <h3 class="border-start border-4 border-success ps-3 mb-4">2. Data Mahasiswa (Table Style)</h3>
+            <div class="card shadow-sm border-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>#</th>
+                                <th>Nama Lengkap</th>
+                                <th>Asal Kota</th>
+                                <th>Umur</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Budi Rojadi</td>
+                                <td>Semarang</td>
+                                <td><span class="badge bg-primary">35 th</span></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Yulia Santi</td>
+                                <td>Bekasi</td>
+                                <td><span class="badge bg-success">32 th</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: IMAGE & GRADIENT BUTTONS -->
+        <section class="mb-5">
+            <div class="row align-items-center bg-white p-4 rounded shadow-sm">
+                <div class="col-md-4 text-center">
+                    <h4 class="mb-3">Responsive Image</h4>
+                    <img src="https://images.unsplash.com" class="img-fluid img-thumbnail shadow-sm" alt="Coding">
+                </div>
+                <div class="col-md-8">
+                    <h4 class="mb-3">Colorful Button Styles</h4>
+                    <div class="d-flex flex-wrap">
+                        <button class="btn btn-grad btn-p px-4 py-2">Primary</button>
+                        <button class="btn btn-grad btn-s px-4 py-2">Success</button>
+                        <button class="btn btn-grad btn-d px-4 py-2">Danger</button>
+                        <button class="btn btn-grad btn-w px-4 py-2 text-dark">Warning</button>
+                        <button class="btn btn-grad btn-i btn-sm">Info Small</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: HORIZONTAL FORM -->
+        <section>
+            <h3 class="border-start border-4 border-dark ps-3 mb-4">4. Horizontal Login Form</h3>
+            <div class="card border-0 shadow">
+                <div class="card-body p-5">
+                    <form>
+                        <div class="row mb-4">
+                            <label class="col-sm-2 col-form-label fw-bold">Username</label>
+                            <div class="col-sm-10">
+                                <input type="text" class="form-control border-2" placeholder="Masukkan username anda...">
+                            </div>
+                        </div>
+                        <div class="row mb-4">
+                            <label class="col-sm-2 col-form-label fw-bold">Password</label>
+                            <div class="col-sm-10">
+                                <input type="password" class="form-control border-2" placeholder="Masukkan password anda...">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-10 offset-sm-2">
+                                <button type="submit" class="btn btn-dark w-100 fw-bold py-2 shadow">LOGIN SEKARANG</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Script JS -->
+    <script src="https://code.jquery.com"></script>
+    <script src="https://cdn.jsdelivr.net"></script>
+</body>
+</html>
